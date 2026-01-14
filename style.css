@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #050505;
+    font-family: 'Inter', sans-serif;
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    pointer-events: none;
+    z-index: 10;
+}
+
+h1 {
+    font-weight: 300;
+    letter-spacing: 0.2em;
+    margin: 0;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+p {
+    margin: 5px 0 0 0;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
